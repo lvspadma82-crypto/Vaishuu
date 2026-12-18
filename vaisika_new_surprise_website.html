@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Vaisika — A Little Surprise</title>
+<style>
+:root{--ink:#26324a;--muted:#66728a;--cream:#fffaf1;--peach:#ffd8c7;--coral:#f28b78;--blue:#b9d9ee;--lav:#d9d0f2;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}.top{min-height:100vh;display:grid;place-items:center;padding:28px 18px;background:radial-gradient(circle at 15% 15%,#ffe1d4 0 10%,transparent 30%),radial-gradient(circle at 85% 80%,#dceafa 0 12%,transparent 32%),var(--cream);position:relative;overflow:hidden}
+.stamp{position:absolute;top:24px;right:22px;border:1px solid #e9a99a;border-radius:50%;width:82px;height:82px;display:grid;place-items:center;text-align:center;font:11px Arial;letter-spacing:2px;transform:rotate(12deg);color:#b9685d}
+.cover{max-width:760px;text-align:center;padding:48px 24px;border:1px solid #e8cfc1;background:#ffffffa8;backdrop-filter:blur(8px);box-shadow:12px 12px 0 #e9d9ce;border-radius:8px;position:relative}
+.eyebrow{font:11px Arial;letter-spacing:4px;text-transform:uppercase;color:#bd766c}.cover h1{font-size:clamp(46px,9vw,88px);line-height:.95;margin:22px 0 14px;font-weight:400}.cover h1 span{color:#e17e71;font-style:italic}.cover p{font:15px/1.8 Arial;color:var(--muted);max-width:480px;margin:18px auto 28px}
+.btn{border:0;background:var(--ink);color:white;padding:14px 23px;border-radius:3px;letter-spacing:1px;font:12px Arial;text-transform:uppercase;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 7px 0 #e6b9a9}.small{font:11px Arial;color:#8991a0;margin-top:16px}
+main{max-width:900px;margin:auto;padding:20px}.section{padding:82px 10px;border-bottom:1px solid #eadfd5}.kicker{font:11px Arial;letter-spacing:3px;text-transform:uppercase;color:#c47d72}.section h2{font-size:clamp(32px,6vw,54px);font-weight:400;line-height:1.05;margin:13px 0 22px}.section p{font:15px/1.9 Arial;color:#59657a;max-width:680px}
+.note{background:#fff;border:1px solid #ead9cf;padding:26px;max-width:680px;box-shadow:7px 7px 0 #f0e4dc;transform:rotate(-.6deg);margin:28px 0}
+.note p{margin:0}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}.tile{padding:24px;min-height:180px;border-radius:4px}.tile h3{font-size:25px;font-weight:400;margin:0 0 12px}.tile p{font-size:13px;margin:0}.peach{background:#ffe1d5}.blue{background:#dcecf6}.lav{background:#e8e2f7}.white{background:#fff;border:1px solid #eee0d8}
+.swetha{background:#e7f0f8;border-left:5px solid #7da9c7;padding:30px;margin:28px 0}.swetha .name{font-size:clamp(38px,7vw,64px);color:#47799d;margin:8px 0 18px}
+.reveal{display:none;margin-top:20px;padding:22px;background:#fff;border:1px dashed #8eabc2;font:15px/1.8 Arial;color:#53677a}.reveal.show{display:block;animation:fade .5s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.timeline{border-left:1px solid #d7a99c;margin:30px 0 0 8px;padding-left:25px}.moment{margin:0 0 25px;position:relative}.moment:before{content:"";position:absolute;left:-31px;top:5px;width:11px;height:11px;background:#e58d7e;border-radius:50%}.moment strong{font:11px Arial;letter-spacing:2px;color:#c17c70}.moment p{margin:6px 0}
+.final{background:var(--ink);color:white;text-align:center;padding:70px 24px;margin:30px 0 10px}.final h2{font-size:clamp(38px,7vw,65px);font-weight:400;margin:0 0 15px}.final p{color:#dce5f0;margin:0 auto 24px}
+footer{text-align:center;padding:30px 12px;color:#8991a0;font:11px Arial;letter-spacing:1px}
+@media(max-width:620px){.two{grid-template-columns:1fr}.cover{padding:42px 18px}.section{padding:60px 4px}}
+</style>
+</head>
+<body>
+<section class="top" id="home">
+ <div class="stamp">A NOTE<br>FOR YOU<br>✦ 20 DEC</div>
+ <div class="cover">
+  <div class="eyebrow">A little something, made with care</div>
+  <h1>Dear <span>Vaisika.</span></h1>
+  <p>This isn't the same old birthday page. It's a tiny collection of words, wishes, and people who make your world feel like yours.</p>
+  <button class="btn" onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">Open your surprise ↘</button>
+  <div class="small">A NEW PAGE • JUST FOR YOU</div>
+ </div>
+</section>
+<main>
+<section class="section" id="story">
+ <div class="kicker">01 / The little story</div>
+ <h2>Three years.<br><i>So many little chapters.</i></h2>
+ <p>Not every memory needs a big celebration. Sometimes it's the random talks, the silly moments, the misunderstandings we move past, and the simple comfort of knowing a friend is there.</p>
+ <div class="timeline">
+  <div class="moment"><strong>CHAPTER ONE</strong><p>The beginning — when a new friendship started becoming familiar.</p></div>
+  <div class="moment"><strong>CHAPTER TWO</strong><p>The in-between — all the conversations, laughs, and memories collected along the way.</p></div>
+  <div class="moment"><strong>CHAPTER THREE</strong><p>Today — still growing, still making room for more good moments.</p></div>
+ </div>
+</section>
+<section class="section">
+ <div class="kicker">02 / Your kind of things</div>
+ <h2>A few things that feel <i>so you.</i></h2>
+ <div class="two">
+  <div class="tile blue"><h3>Blue skies</h3><p>A favourite colour and a little reminder that fresh starts are always possible.</p></div>
+  <div class="tile peach"><h3>Big dreams</h3><p>Thar thoughts, MT-15 excitement, and plans that make you look forward to what's next.</p></div>
+  <div class="tile lav"><h3>Good food</h3><p>Biryani, chapathi, and the happiness of a proper favourite meal.</p></div>
+  <div class="tile white"><h3>Your lucky little numbers</h3><p>6 & 7 — tiny details that make this page feel personal.</p></div>
+ </div>
+</section>
+<section class="section">
+ <div class="kicker">03 / A special page</div>
+ <h2>Some people have<br><i>their own place in your story.</i></h2>
+ <div class="swetha">
+  <div class="kicker">A page dedicated to</div>
+  <div class="name">SWETHA ♡</div>
+  <p>Vaisika, I know Swetha is someone you want in your life. So this page has a place for her too — not as a passing mention, but as someone important in your story.</p>
+  <p>May you both keep making memories, cheering each other on, sharing ordinary days, and finding reasons to smile together. I hope your friendship gets many more lovely chapters.</p>
+  <button class="btn" style="background:#47799d" onclick="document.getElementById('swethaReveal').classList.toggle('show')">A hidden note for you two</button>
+  <div class="reveal" id="swethaReveal">Dear Vaisika & Swetha,<br>May the years ahead bring you more shared jokes, kind words, new adventures, and memories you can look back on with a smile. Keep choosing kindness and making space for each other. ♡</div>
+ </div>
+ <p>And this is your reminder: the people who matter to you deserve to know that they matter.</p>
+</section>
+<section class="section">
+ <div class="kicker">04 / A note from Lakshuu</div>
+ <h2>Whenever life gets a little loud…</h2>
+ <div class="note"><p>Vaisika, I hope you always feel comfortable being yourself around the people you trust. You can share the happy things, the confusing things, or just random thoughts whenever you feel like it. I'll do my best to listen without judging. And I hope you always have caring people around you who support you, too. You deserve that kind of kindness.</p></div>
+</section>
+<section class="section">
+ <div class="kicker">05 / Your next chapter</div>
+ <h2>May this year bring…</h2>
+ <div class="two">
+  <div class="tile peach"><h3>New beginnings</h3><p>Opportunities that excite you and the courage to try.</p></div>
+  <div class="tile blue"><h3>Real happiness</h3><p>Peaceful days, genuine laughs, and people who celebrate you.</p></div>
+  <div class="tile lav"><h3>Beautiful memories</h3><p>Little adventures that become your favourite stories.</p></div>
+  <div class="tile white"><h3>More you</h3><p>More confidence to grow into the person you want to be.</p></div>
+ </div>
+</section>
+<section class="final">
+ <div class="kicker" style="color:#f2b7a9">THE LAST LITTLE NOTE</div>
+ <h2>Keep this page.<br>Keep being you.</h2>
+ <p>Happy Birthday, Vaisika! Here's to your story, your favourite people, and all the chapters still waiting to happen. ♡</p>
+ <button class="btn" style="background:#f2b7a9;color:#26324a" onclick="window.scrollTo({top:0,behavior:'smooth'})">Read it again ↑</button>
+</section>
+</main>
+<footer>MADE WITH CARE • FOR VAISIKA • 20 DECEMBER</footer>
+<script>
+document.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{}));
+</script>
+</body>
+</html>
